@@ -22,3 +22,5 @@ ThreatForge’s pipeline includes:
 2. **Payload Construction** – Builds controlled test payloads according to function parameter priorities.  
 3. **Dynamic Injection + Instrumentation** – Executes hooks in sandbox mode to capture runtime behaviors.  
 4. **Verification & Detection** – Determines over‑privileged functions by analyzing access to sensitive domains (`API keys`, `model outputs`, `device access`, `session metadata`). 
+
+[exampel.pdf](https://github.com/user-attachments/files/28339778/exampel.pdf)
